@@ -1,0 +1,14 @@
+# .NET
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+# Node / Vite
+node_modules/
+client/dist/
+
+# Local secrets & environment overrides
+appsettings.*.local.json
+.env.local
